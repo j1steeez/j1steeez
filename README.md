@@ -2,24 +2,6 @@
 
 building native apps and shipping stuff people actually open twice.
 
-
-## featured
-
-### [TimeKeeper](https://github.com/j1steeez/TimeKeeper)
-native **SwiftUI** watch collection tracker for **Mac & iPhone**.
-
-wants, owned, sold. photos, tiers (Rep / Cheap / High-end), prices, JSON backup, soft remove archive. the whole collector loop.
-
-```text
-SwiftUI · SwiftData · macOS · iOS
-```
-
-<p>
-  <a href="https://github.com/j1steeez/TimeKeeper">
-    <img src="https://raw.githubusercontent.com/j1steeez/TimeKeeper/main/docs/screenshots/collection.jpg" alt="TimeKeeper" width="360" />
-  </a>
-</p>
-
 ## what i'm into
 
 - **native apple:** SwiftUI, SwiftData, UX that doesn't scream system gray
@@ -33,9 +15,3 @@ SwiftUI · SwiftData · macOS · iOS
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
-## currently
-
-- cooking **TimeKeeper** into a collector ready Mac + iPhone experience
-
-**start here:** [TimeKeeper](https://github.com/j1steeez/TimeKeeper)
